@@ -1,0 +1,8 @@
+telethon>=1.36
+anthropic>=0.40
+python-dotenv>=1.0
+yfinance>=0.2
+robin_stocks>=3.4
+pyotp>=2.9
+schwab-py>=1.4
+pytest>=8.0

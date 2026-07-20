@@ -24,3 +24,7 @@ temp_*
 *.py[cod]
 *$py.class
 .pytest_cache/
+*.session
+*.session-journal
+ai_agents/telegram_trading_bot/data/*.db
+ai_agents/telegram_trading_bot/data/schwab_token.json
